@@ -8,9 +8,9 @@ import os
 def sendEmail(message):
     smtp_server = "smtp.gmail.com"
     port = 587
-    sender_email = "jainam.18201@sakec.ac.in"
-    password = "forh yeht ckcn tssx"
-    receiver_email = "jainam.18201@sakec.ac.in"
+    sender_email = "Sender Email"
+    password = "which you will get from sender app passwords"
+    receiver_email = "receiver email"
 
     server = None
     try:
@@ -77,4 +77,5 @@ CLIPBOARD ACTIVITY:
         print(f"Error sending email: {e}")
     finally:
         if server is not None:
+
             server.quit()
